@@ -10,18 +10,11 @@ auto = true
 
 [tools]
 age = "latest"
-claude-code = { version = "latest", lazy = true }
 fnox = "latest"
 go = "latest"
 node = "latest"
-opencode = { version = "latest", lazy = true }
 pipx = "latest"
 pnpm = "latest"
 python = "latest"
 rust = "latest"
 usage = "latest"
-
-[tasks.proton-latest]
-skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
-description = "Install all proton latest versions"
-run = "flatpak run com.vysp3r.ProtonPlus update all"

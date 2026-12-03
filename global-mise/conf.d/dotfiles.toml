@@ -1,19 +1,11 @@
 [dotfiles]
-"~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
-"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
-"~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
 "~/.config/btop" = { source = "~/dotfiles/btop" }
-"~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
 "~/.config/fastfetch" = { source = "~/dotfiles/fastfetch" }
 "~/.config/ghostty" = { source = "~/dotfiles/ghostty", mode = "symlink-each" }
 "~/.config/nvim" = { source = "~/dotfiles/nvim" }
-"~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
 "~/.config/sh" = { source = "~/dotfiles/sh" }
-"~/.config/solaar" = { source = "~/dotfiles/solaar" }
 "~/.config/starship.toml" = { source = "~/dotfiles/starship/starship.toml" }
-"~/.config/systemd/user" = { source = "~/dotfiles/systemd", mode = "symlink-each" }
-"~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.config/wezterm" = { source = "~/dotfiles/wezterm" }
 "~/.config/zsh" = { source = "~/dotfiles/zsh/config" }
 "~/.ideavimrc" = { source = "~/dotfiles/ideavim/ideavimrc" }
@@ -21,5 +13,4 @@
 "~/.local/scripts" = { source = "~/dotfiles/scripts" }
 "~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
 "~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
-"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }

@@ -4,3 +4,6 @@
 
 # machine-local shell settings (~/.config/sh is a symlink to sh/)
 sh/local.sh
+
+# machine-local mise config (miserc.local.toml from --save-env, config.local.toml, ...)
+*.local.toml
