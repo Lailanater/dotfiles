@@ -9,7 +9,7 @@
 "~/.config/ghostty" = { source = "ghostty", mode = "symlink-each" }
 "~/.ideavimrc" = { source = "ideavim/ideavimrc" }
 "~/.config/MangoHud" = { source = "mangohud" }
-"~/.config/mise" = { source = "mise-global" }
+"~/.config/mise" = { source = "global-mise" }
 "~/.config/nvim" = { source = "nvim" }
 "~/.config/opencode" = { source = "opencode", mode = "symlink-each" }
 "~/.local/scripts" = { source = "scripts" }
