@@ -32,6 +32,8 @@ function update_package_manager() {
     else
       sudo pacman -Syu
     fi
+    echo "Removing unused packages (orphans)..."
+    pacman -Qdtq | sudo pacman -Rns --noconfirm - 2>/dev/null
   fi
 
   # Homebrew update (might have both package manager and homebrew installed)
