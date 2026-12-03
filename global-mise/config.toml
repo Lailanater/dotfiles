@@ -18,3 +18,20 @@ pnpm = "latest"
 python = "latest"
 rust = "latest"
 usage = "latest"
+
+[dotfiles]
+"~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
+"~/.config/btop" = { source = "~/dotfiles/btop" }
+"~/.config/fastfetch" = { source = "~/dotfiles/fastfetch" }
+"~/.config/ghostty" = { source = "~/dotfiles/ghostty", mode = "symlink-each" }
+"~/.config/nvim" = { source = "~/dotfiles/nvim" }
+"~/.config/sh" = { source = "~/dotfiles/sh" }
+"~/.config/starship.toml" = { source = "~/dotfiles/starship/starship.toml" }
+"~/.config/wezterm" = { source = "~/dotfiles/wezterm" }
+"~/.config/zsh" = { source = "~/dotfiles/zsh/config" }
+"~/.ideavimrc" = { source = "~/dotfiles/ideavim/ideavimrc" }
+"~/.local/bin" = { source = "~/dotfiles/bin", mode = "symlink-each" }
+"~/.local/scripts" = { source = "~/dotfiles/scripts" }
+"~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
+"~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
+"~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
