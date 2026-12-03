@@ -1,29 +1,29 @@
 [dotfiles]
+"~/.config/MangoHud" = { source = "mangohud" }
+"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
 "~/.config/alacritty" = { source = "alacritty" }
 "~/.config/autostart" = { source = "autostart", mode = "symlink-each" }
-"~/.local/bin" = { source = "bin", mode = "symlink-each" }
 "~/.config/btop" = { source = "btop" }
 "~/.config/easyeffects" = { source = "easyeffects" }
 "~/.config/fastfetch" = { source = "fastfetch" }
-"~/.local/share/fonts" = { source = "fonts", mode = "symlink-each" }
 "~/.config/ghostty" = { source = "ghostty", mode = "symlink-each" }
-"~/.ideavimrc" = { source = "ideavim/ideavimrc" }
-"~/.config/MangoHud" = { source = "mangohud" }
 "~/.config/mise" = { source = "global-mise" }
 "~/.config/nvim" = { source = "nvim" }
 "~/.config/opencode" = { source = "opencode", mode = "symlink-each" }
-"~/.local/scripts" = { source = "scripts" }
 "~/.config/sh" = { source = "sh" }
 "~/.config/solaar" = { source = "solaar" }
 "~/.config/starship.toml" = { source = "starship/starship.toml" }
 "~/.config/systemd/user" = { source = "systemd", mode = "symlink-each" }
-"~/.tmux.conf" = { source = "tmux/tmux.conf" }
-"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
 "~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
-"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
 "~/.config/wezterm" = { source = "wezterm" }
-"~/.zshrc" = { source = "zsh/zshrc" }
 "~/.config/zsh" = { source = "zsh/config" }
+"~/.ideavimrc" = { source = "ideavim/ideavimrc" }
+"~/.local/bin" = { source = "bin", mode = "symlink-each" }
+"~/.local/scripts" = { source = "scripts" }
+"~/.local/share/fonts" = { source = "fonts", mode = "symlink-each" }
+"~/.tmux.conf" = { source = "tmux/tmux.conf" }
+"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
+"~/.zshrc" = { source = "zsh/zshrc" }
 
 [bootstrap.files."/etc/udev/rules.d/70-razer-webhid.rules"]
 source = "razer/70-razer-webhid.rules"
