@@ -1,0 +1,41 @@
+[bootstrap.files."/etc/udev/rules.d/70-razer-webhid.rules"]
+source = "~/dotfiles/razer/70-razer-webhid.rules"
+owner = "root"
+group = "root"
+mode = "0644"
+replace = true
+
+[bootstrap.files."/usr/local/bin/lail-gaming"]
+source = "~/dotfiles/gaming/lail-gaming"
+owner = "root"
+group = "root"
+mode = "0755"
+replace = true
+
+[bootstrap.files."/usr/local/bin/lail-renice"]
+source = "~/dotfiles/ananicy/lail-renice"
+owner = "root"
+group = "root"
+mode = "0755"
+replace = true
+
+[bootstrap.files."/usr/local/bin/record-game"]
+source = "~/dotfiles/gaming/record-game"
+owner = "root"
+group = "root"
+mode = "0755"
+replace = true
+
+[bootstrap.files."/etc/ananicy.d/00-default/games/clail-blacklist.txt"]
+source = "~/dotfiles/ananicy/clail-blacklist.txt"
+owner = "root"
+group = "root"
+mode = "0644"
+replace = true
+
+[bootstrap.files."/etc/polkit-1/rules.d/99-scx-loader.rules"]
+source = "~/dotfiles/scx/99-scx-loader.rules"
+owner = "root"
+group = "root"
+mode = "0644"
+replace = true

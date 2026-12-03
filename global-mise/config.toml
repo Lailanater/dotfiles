@@ -1,5 +1,6 @@
 [settings]
 minimum_release_age = "0s"
+write_targets = { dotfiles = "~/.config/mise/conf.d/dotfiles.toml" }
 
 [settings.dotfiles]
 root = "~/dotfiles"

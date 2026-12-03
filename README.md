@@ -1,8 +1,12 @@
 # dotfiles
 
-Deployed with [mise](https://mise.jdx.dev): `mise.toml` declares where every file goes.
+Deployed with [mise](https://mise.jdx.dev). `global-mise/` is mise's global config (`~/.config/mise` links to it), and its `conf.d/` declares where every file goes:
 
-Each top-level folder is one application (`nvim/`, `zsh/`, `gaming/`, ...). Where its files go is set in `mise.toml`, not by the folder layout.
+- `global-mise/config.toml`: settings, tools and tasks
+- `global-mise/conf.d/dotfiles.toml`: home files
+- `global-mise/conf.d/system.toml`: system files
+
+Each top-level folder is one application (`nvim/`, `zsh/`, `gaming/`, ...). Where its files go is set in `global-mise/conf.d/`, not by the folder layout.
 
 - **Home files** are `[dotfiles]` entries, symlinked into `~`.
 - **System files** (`gaming/`, `ananicy/`, `razer/`, `scx/`) are `[bootstrap.files]` entries, installed as root-owned copies.
@@ -10,17 +14,34 @@ Each top-level folder is one application (`nvim/`, `zsh/`, `gaming/`, ...). Wher
 ## Quickstart
 
 ```shell
-git clone https://github.com/Lailanater/dotfiles.git ~/dotfiles
-cd ~/dotfiles
-mise trust
-mise bootstrap --only files,dotfiles
+mise bootstrap --from https://github.com/Lailanater/dotfiles.git --from-dir ~/dotfiles --config-dir global-mise
 ```
 
-The system files need sudo, so mise asks for it when it gets to them.
+This clones the repo to `~/dotfiles`, links `~/.config/mise` to `~/dotfiles/global-mise`, then runs the full bootstrap. The system files need sudo, so mise asks for it when it gets to them.
+
+To pull and re-apply later:
+
+```shell
+mise bootstrap --update
+```
+
+#### Home files only, without sudo
+
+On a machine where you only want the home files (e.g. a Steam Deck, where `/usr` is read-only anyway), add `--only dotfiles` to skip everything that needs sudo:
+
+```shell
+# first install
+mise bootstrap --from https://github.com/Lailanater/dotfiles.git --from-dir ~/dotfiles --config-dir global-mise --only dotfiles
+
+# pull and re-apply later
+mise bootstrap --update --only dotfiles
+```
+
+Use `--only dotfiles,tools` to also install the mise tools.
 
 ## Usage
 
-Run these from `~/dotfiles`, or add `-C ~/dotfiles` to run them from anywhere.
+The config is global, so these work from any directory.
 
 #### Deploying everything
 
@@ -60,14 +81,16 @@ mise bootstrap --only files,dotfiles --dry-run
 ## Adding files
 
 - **A file in an app folder that's already deployed** (e.g. a new file in `nvim/`) is live right away when the folder is linked as a whole, or after the next apply for `symlink-each` folders.
-- **A new app:** put its files in `<app>/` and add a `[dotfiles]` entry to `mise.toml`, e.g.
+- **A new app:** `mise dot add ~/.config/<app>` copies it into `~/dotfiles`, links it back and adds the entry to `global-mise/conf.d/dotfiles.toml`. To write the entry by hand:
 
   ```toml
-  "~/.config/<app>" = { source = "<app>" }                          # link the whole folder
-  "~/.config/<app>" = { source = "<app>", mode = "symlink-each" }   # link file by file, when the app keeps other files there
+  "~/.config/<app>" = { source = "~/dotfiles/<app>" }                          # link the whole folder
+  "~/.config/<app>" = { source = "~/dotfiles/<app>", mode = "symlink-each" }   # link file by file, when the app keeps other files there
   ```
 
-- **A system file:** put it in the folder of the app it belongs to and add a `[bootstrap.files."/path/on/system"]` entry with `source`, `owner`, `group` and `mode`.
+  Write sources as `~/dotfiles/...`: a relative source resolves from `conf.d/`, not the repo root.
+
+- **A system file:** put it in the folder of the app it belongs to and add a `[bootstrap.files."/path/on/system"]` entry to `global-mise/conf.d/system.toml` with `source`, `owner`, `group` and `mode`.
 
 ## Editing system files
 
