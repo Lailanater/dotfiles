@@ -66,3 +66,11 @@ owner = "root"
 group = "root"
 mode = "0644"
 replace = true
+
+[tasks.pull]
+run = '''
+mise dot unapply -y
+git pull
+mise dot apply -y
+'''
+description = "Remove current dots, pull latest dots and then apply them. This is useful in a scenario where a new commit changes the folder structure significantly and avoids breakage."
