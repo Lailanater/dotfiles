@@ -11,10 +11,9 @@
 # export LOW_LATENCY_LAYER=${LOW_LATENCY_LAYER:-1}
 
 ## Mangohud ##
-export MANGOHUD=${MANGOHUD:-1}
 if [[ -n "$FPS_LIMIT" ]]; then
   # FPS_LIMIT=0 is uncapped
   export MANGOHUD_CONFIG=read_cfg,fps_limit=${FPS_LIMIT}
 fi
 
-exec game-performance "$@"
+exec mangohud game-performance "$@"
