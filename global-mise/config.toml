@@ -35,3 +35,17 @@ usage = "latest"
 "~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
 "~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
+
+[bootstrap.packages]
+"pacman:btop" = { env = ["desktop", "server"] }
+"brew:btop" = { env = "deck", os = "macos" }
+"pacman:fastfetch" = { env = ["desktop", "server"] }
+"brew:fastfetch" = { env = "deck", os = "macos" }
+"pacman:neovim" = { env = ["desktop", "server"] }
+"brew:neovim" = { env = "deck", os = "macos" }
+"pacman:starship" = { env = ["desktop", "server"] }
+"brew:starship" = { env = "deck", os = "macos" }
+"pacman:wezterm" = { env = ["desktop", "server"] }
+"brew:wezterm" = { env = "deck", os = "macos" }
+"pacman:zsh" = { env = ["desktop", "server"] }
+"brew:zsh" = { env = "deck", os = "macos" }
