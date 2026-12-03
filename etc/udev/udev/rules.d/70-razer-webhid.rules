@@ -1,0 +1,2 @@
+# Let the logged-in user open Razer HID devices (WebHID / Razer Synapse for Web in Chrome)
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", TAG+="uaccess"

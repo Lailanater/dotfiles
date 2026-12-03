@@ -1,8 +1,0 @@
-#!/usr/bin/env sh
-
-~/dotfiles/home/dots
-~/dotfiles/etc/dots
-~/dotfiles/usr/dots
-
-# Run source shell script
-source ~/dotfiles/home/bin/dot-local/bin/shrc
