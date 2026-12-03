@@ -39,7 +39,7 @@ function update_package_manager() {
   # Homebrew update (might have both package manager and homebrew installed)
   if command_exists brew; then
     printf "\nChecking for updates with homebrew...\n"
-    brew update && brew upgrade
+    brew update && brew upgrade -y
   fi
 }
 
