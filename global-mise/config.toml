@@ -1,6 +1,9 @@
 [settings]
 minimum_release_age = "0s"
 
+[settings.dotfiles]
+root = "~/dotfiles"
+
 [settings.self_update]
 auto = true
 
