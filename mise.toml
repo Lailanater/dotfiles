@@ -1,69 +1,67 @@
 [dotfiles]
-"~/.config/alacritty" = { source = "home/alacritty/dot-config/alacritty", mode = "symlink-each" }
-"~/.config/autostart" = { source = "home/autostart/dot-config/autostart", mode = "symlink-each" }
-"~/.local/bin" = { source = "home/bin/dot-local/bin", mode = "symlink-each" }
-"~/.config/btop" = { source = "home/btop/dot-config/btop", mode = "symlink-each" }
-"~/.config/easyeffects" = { source = "home/easyeffects/dot-config/easyeffects", mode = "symlink-each" }
-"~/.config/fastfetch" = { source = "home/fastfetch/dot-config/fastfetch", mode = "symlink-each" }
-"~/.local/share/fonts" = { source = "home/fonts/dot-local/share/fonts", mode = "symlink-each", exclude = [
-  ".uuid",
-] }
-"~/.config/ghostty" = { source = "home/ghostty/dot-config/ghostty", mode = "symlink-each" }
-"~/.ideavimrc" = { source = "home/ideavim/dot-ideavimrc" }
-"~/.config/MangoHud" = { source = "home/mangohud/dot-config/MangoHud", mode = "symlink-each" }
-"~/.config/mise/config.toml" = { source = "home/mise/dot-config/mise/config.toml" }
-"~/.config/nvim" = { source = "home/nvim/dot-config/nvim", mode = "symlink-each", dot_prefix = true }
-"~/.config/opencode" = { source = "home/opencode/dot-config/opencode", mode = "symlink-each" }
-"~/.local/scripts" = { source = "home/scripts/dot-local/scripts", mode = "symlink-each" }
-"~/.config/sh" = { source = "home/sh/dot-config/sh", mode = "symlink-each" }
-"~/.config/solaar" = { source = "home/solaar/dot-config/solaar", mode = "symlink-each" }
-"~/.config/systemd/user" = { source = "home/systemd/dot-config/systemd/user", mode = "symlink-each" }
-"~/.tmux.conf" = { source = "home/tmux/dot-tmux.conf" }
-"~/.config/Vencord" = { source = "home/vencord/dot-config/Vencord", mode = "symlink-each" }
-"~/.config/vesktop" = { source = "home/vesktop/dot-config/vesktop", mode = "symlink-each" }
-"~/.var/app/dev.vencord.Vesktop" = { source = "home/vesktop/dot-var/app/dev.vencord.Vesktop", mode = "symlink-each" }
-"~/.config/wezterm" = { source = "home/wezterm/dot-config/wezterm", mode = "symlink-each" }
-"~/.zshrc" = { source = "home/zsh/dot-zshrc" }
-"~/.config/zsh" = { source = "home/zsh/dot-config/zsh", mode = "symlink-each" }
-"~/.config/starship.toml" = { source = "home/zsh/dot-config/starship.toml" }
+"~/.config/alacritty" = { source = "alacritty" }
+"~/.config/autostart" = { source = "autostart", mode = "symlink-each" }
+"~/.local/bin" = { source = "bin", mode = "symlink-each" }
+"~/.config/btop" = { source = "btop" }
+"~/.config/easyeffects" = { source = "easyeffects" }
+"~/.config/fastfetch" = { source = "fastfetch" }
+"~/.local/share/fonts" = { source = "fonts", mode = "symlink-each" }
+"~/.config/ghostty" = { source = "ghostty", mode = "symlink-each" }
+"~/.ideavimrc" = { source = "ideavim/ideavimrc" }
+"~/.config/MangoHud" = { source = "mangohud" }
+"~/.config/mise/config.toml" = { source = "mise-global/config.toml" }
+"~/.config/nvim" = { source = "nvim" }
+"~/.config/opencode" = { source = "opencode", mode = "symlink-each" }
+"~/.local/scripts" = { source = "scripts" }
+"~/.config/sh" = { source = "sh" }
+"~/.config/solaar" = { source = "solaar" }
+"~/.config/starship.toml" = { source = "starship/starship.toml" }
+"~/.config/systemd/user" = { source = "systemd", mode = "symlink-each" }
+"~/.tmux.conf" = { source = "tmux/tmux.conf" }
+"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
+"~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
+"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "vencord/catppuccin-mocha.theme.css" }
+"~/.config/wezterm" = { source = "wezterm" }
+"~/.zshrc" = { source = "zsh/zshrc" }
+"~/.config/zsh" = { source = "zsh/config" }
 
 [bootstrap.files."/etc/udev/rules.d/70-razer-webhid.rules"]
-source = "etc/udev/udev/rules.d/70-razer-webhid.rules"
+source = "razer/70-razer-webhid.rules"
 owner = "root"
 group = "root"
 mode = "0644"
 replace = true
 
 [bootstrap.files."/usr/local/bin/lail-gaming"]
-source = "usr/local-bin/local/bin/lail-gaming"
+source = "gaming/lail-gaming"
 owner = "root"
 group = "root"
 mode = "0755"
 replace = true
 
 [bootstrap.files."/usr/local/bin/lail-renice"]
-source = "usr/local-bin/local/bin/lail-renice"
+source = "ananicy/lail-renice"
 owner = "root"
 group = "root"
 mode = "0755"
 replace = true
 
 [bootstrap.files."/usr/local/bin/record-game"]
-source = "usr/local-bin/local/bin/record-game"
+source = "gaming/record-game"
 owner = "root"
 group = "root"
 mode = "0755"
 replace = true
 
 [bootstrap.files."/etc/ananicy.d/00-default/games/clail-blacklist.txt"]
-source = "etc/ananicy/ananicy.d/00-default/games/clail-blacklist.txt"
+source = "ananicy/clail-blacklist.txt"
 owner = "root"
 group = "root"
 mode = "0644"
 replace = true
 
 [bootstrap.files."/etc/polkit-1/rules.d/99-scx-loader.rules"]
-source = "etc/polkit/polkit-1/rules.d/99-scx-loader.rules"
+source = "scx/99-scx-loader.rules"
 owner = "root"
 group = "root"
 mode = "0644"
