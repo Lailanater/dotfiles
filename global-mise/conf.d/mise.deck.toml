@@ -1,2 +1,13 @@
 [settings]
-system_packages.managers = ["brew"]
+system_packages.managers = ["brew", "flatpak-user"]
+
+[bootstrap.packages]
+"flatpak-user:com.github.tchx84.Flatseal" = "latest"
+"flatpak-user:com.heroicgameslauncher.hgl" = "latest"
+"flatpak-user:com.vysp3r.ProtonPlus" = "latest"
+"flatpak-user:com.discordapp.Discord" = "latest"
+"flatpak-user:dev.vencord.Vesktop" = "latest"
+"flatpak-user:io.github.Faugus.faugus-launcher" = "latest"
+"flatpak-user:org.mozilla.firefox" = "latest"
+"flatpak-user:org.prismlauncher.PrismLauncher" = "latest"
+"flatpak-user:org.wezfurlong.wezterm" = "latest"
