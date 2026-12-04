@@ -15,38 +15,15 @@ Each top-level folder is one application (`nvim/`, `zsh/`, `gaming/`, ...). Wher
 curl -fsSL https://mise.run | sh
 ```
 
-2. Run mise bootstrap from GitHub repo
+2. Bootstrap, setting `-E` to one of the env sets in [`global-mise/miserc.toml`](global-mise/miserc.toml) (e.g. `desktop`, `deck`, `server`):
 
-#### Desktop
-
-```shell
+ ```sh
 ~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
   --from-dir ~/dotfiles \
   --config-dir global-mise \
-  -E desktop \
-  --save-env
-```
-
-#### Steam Deck
-
-```shell
-~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
-  --from-dir ~/dotfiles \
-  --config-dir global-mise \
-  -E deck \
-  --save-env
-```
-
-#### Server
-
-```shell
-~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
-  --from-dir ~/dotfiles \
-  --config-dir global-mise \
-  -E server \
-  --save-env
-```
-
+  --save-env \
+  -E desktop
+ ```
 
 ## Layout
 
