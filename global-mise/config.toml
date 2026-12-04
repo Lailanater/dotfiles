@@ -49,3 +49,6 @@ usage = "latest"
 "brew-cask:wezterm" = { os = "macos" }
 "pacman:zsh" = "latest"
 "brew:zsh" = { os = "macos" }
+
+[bootstrap.user]
+login_shell = "zsh"
