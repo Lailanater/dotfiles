@@ -7,3 +7,11 @@
 "brew:starship" = "latest"
 "pacman:wezterm" = { state = "absent" }
 "brew-cask:wezterm" = "latest"
+"pacman:zsh-autosuggestions" = { state = "absent" }
+"brew:zsh-autosuggestions" = "latest"
+"pacman:zsh-completions" = { state = "absent" }
+"brew:zsh-completions" = "latest"
+"pacman:zsh-syntax-highlighting" = { state = "absent" }
+"brew:zsh-syntax-highlighting" = "latest"
+"pacman:eza" = { state = "absent" }
+"brew:eza" = "latest"
