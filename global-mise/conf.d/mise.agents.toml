@@ -1,6 +1,0 @@
-[dotfiles]
-"~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
-
-[tools]
-claude-code = { version = "latest", lazy = true }
-opencode = { version = "latest", lazy = true }

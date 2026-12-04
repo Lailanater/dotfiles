@@ -1,6 +1,6 @@
 env_conf_d = true
 
 [env_sets]
-desktop = ["desktop-gaming", "agents", "flatpak-gaming", "linux-desktop"]
-deck = ["deck", "flatpak-gaming"]
-server = ["agents"]
+desktop = ["desktop"]
+deck = ["deck"]
+server = []

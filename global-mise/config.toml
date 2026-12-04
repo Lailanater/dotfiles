@@ -18,6 +18,8 @@ pnpm = "latest"
 python = "latest"
 rust = "latest"
 usage = "latest"
+claude-code = { version = "latest", lazy = true }
+opencode = { version = "latest", lazy = true }
 
 [dotfiles]
 "~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
@@ -35,6 +37,20 @@ usage = "latest"
 "~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
 "~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
+"~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
+"~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
+"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
+"~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
+"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
+"~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
+"~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
+"~/.config/solaar" = { source = "~/dotfiles/solaar" }
+"~/.config/systemd/user" = { source = "~/dotfiles/systemd", mode = "symlink-each" }
+
+[tasks.proton-latest]
+skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
+description = "Install all proton latest versions"
+run = "flatpak run com.vysp3r.ProtonPlus update all"
 
 [bootstrap.packages]
 btop = "latest"

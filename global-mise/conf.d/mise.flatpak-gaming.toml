@@ -1,7 +1,0 @@
-[dotfiles]
-"~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
-
-[tasks.proton-latest]
-skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
-description = "Install all proton latest versions"
-run = "flatpak run com.vysp3r.ProtonPlus update all"

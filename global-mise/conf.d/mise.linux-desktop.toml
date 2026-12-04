@@ -1,5 +1,0 @@
-[dotfiles]
-"~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
-"~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
-"~/.config/solaar" = { source = "~/dotfiles/solaar" }
-"~/.config/systemd/user" = { source = "~/dotfiles/systemd", mode = "symlink-each" }
