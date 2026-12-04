@@ -1,0 +1,9 @@
+[bootstrap.packages]
+"pacman:fastfetch" = { state = "absent" }
+"brew:fastfetch" = "latest"
+"pacman:neovim" = { state = "absent" }
+"brew:neovim" = "latest"
+"pacman:starship" = { state = "absent" }
+"brew:starship" = "latest"
+"pacman:wezterm" = { state = "absent" }
+"brew-cask:wezterm" = "latest"
