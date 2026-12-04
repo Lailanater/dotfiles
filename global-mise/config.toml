@@ -49,9 +49,6 @@ usage = "latest"
 "pacman:starship" = "latest"
 "brew:starship" = { os = "macos" }
 
-"pacman:wezterm" = "latest"
-"brew-cask:wezterm" = { os = "macos" }
-
 "pacman:zsh" = "latest"
 "brew:zsh" = { os = "macos" }
 
