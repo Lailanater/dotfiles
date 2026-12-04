@@ -39,16 +39,33 @@ usage = "latest"
 [bootstrap.packages]
 "pacman:btop" = "latest"
 "brew:btop" = { os = "macos" }
+
 "pacman:fastfetch" = "latest"
 "brew:fastfetch" = { os = "macos" }
+
 "pacman:neovim" = "latest"
 "brew:neovim" = { os = "macos" }
+
 "pacman:starship" = "latest"
 "brew:starship" = { os = "macos" }
+
 "pacman:wezterm" = "latest"
 "brew-cask:wezterm" = { os = "macos" }
+
 "pacman:zsh" = "latest"
 "brew:zsh" = { os = "macos" }
+
+"pacman:zsh-autosuggestions" = "latest"
+"brew:zsh-autosuggestions" = { os = "macos" }
+
+"pacman:zsh-completions" = "latest"
+"brew:zsh-completions" = { os = "macos" }
+
+"pacman:zsh-syntax-highlighting" = "latest"
+"brew:zsh-syntax-highlighting" = { os = "macos" }
+
+"pacman:eza" = "latest"
+"brew:eza" = { os = "macos" }
 
 [bootstrap.user]
 login_shell = "zsh"
