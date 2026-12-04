@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# mise bootstrap post-dotfiles hook (limine module): run `sudo limine-update` once
+# whenever /etc/boot/hooks/post.d/85-limine-hide-eac was newly placed or changed,
+# so limine.conf is rebuilt (and re-enrolled/signed) right away instead of at the
+# next kernel update. mise runs hooks on every bootstrap; the checksum stamp makes
+# this a no-op when the file hasn't changed, and it does nothing without Limine.
+set -euo pipefail
+
+hook=/etc/boot/hooks/post.d/85-limine-hide-eac
+stamp="${XDG_STATE_HOME:-$HOME/.local/state}/mise-limine/85-limine-hide-eac.sha256"
+
+[ -f "$hook" ] || exit 0
+command -v limine-update >/dev/null || exit 0
+
+sum=$(sha256sum "$hook" | cut -d' ' -f1)
+[ "$sum" = "$(cat "$stamp" 2>/dev/null)" ] && exit 0
+
+echo "limine: 85-limine-hide-eac is new or changed, running sudo limine-update"
+sudo limine-update
+mkdir -p "$(dirname "$stamp")"
+printf '%s\n' "$sum" >"$stamp"

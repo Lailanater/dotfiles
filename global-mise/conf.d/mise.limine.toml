@@ -1,0 +1,14 @@
+# Hides the linux-cachyos-eac entry from limine.conf; EAC boots via eac-setup's own systemd-boot.
+# Does nothing unless Limine tooling, the EAC kernel and EFI/cachyos-eac are all present.
+[bootstrap.files."/etc/boot/hooks/post.d/85-limine-hide-eac"]
+source = "~/dotfiles/limine/85-limine-hide-eac"
+owner = "root"
+group = "root"
+mode = "0755"
+replace = true
+
+# Applies the hook right away: `sudo limine-update` once when the file above is new or changed
+# (checksum-gated, so safe on every bootstrap). post-dotfiles runs after files are placed.
+[bootstrap.hooks.post-dotfiles]
+description = "limine: apply 85-limine-hide-eac to limine.conf"
+run = "~/dotfiles/limine/limine-hide-eac-sync"

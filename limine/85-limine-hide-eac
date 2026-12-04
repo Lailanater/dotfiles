@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Limine post-hook (/etc/boot/hooks/post.d/): remove the linux-cachyos-eac entry
+# from limine.conf but keep its files.
+#
+# The EAC kernel is only meant to be started by the separate CachyOS-signed
+# systemd-boot that eac-setup installs (EFI/cachyos-eac, "sudo eac-setup boot").
+# That loader reads /boot/<machine-id>/linux-cachyos-eac/ directly, so it does not
+# need the Limine entry. Started from Limine, the EAC kernel fails EAC's checks.
+#
+# Runs after every kernel build and limine-snapper-sync run, and before
+# 90-limine-enroll-config, so the edited limine.conf is enrolled and signed.
+# The caller already holds the boot partition lock, hence --no-mutex.
+#
+# Safe on other machines: it does nothing unless all of these are true.
+
+# Limine tooling is installed (nothing else runs /etc/boot/hooks, but be sure)
+command -v limine-entry-tool >/dev/null || exit 0
+# The EAC kernel is installed
+pacman -Q linux-cachyos-eac &>/dev/null || exit 0
+# eac-setup's separate EAC loader exists, so EAC stays bootable without the Limine entry
+eac_loader=
+for esp in /boot /efi /boot/efi; do
+    [ -f "$esp/EFI/cachyos-eac/systemd-bootx64.efi" ] && eac_loader=$esp && break
+done
+[ -n "$eac_loader" ] || exit 0
+# There is a main EAC entry to remove ("//name", not a "////name" snapshot copy);
+# limine-snapper-sync also runs hooks when no kernel entry changed
+grep -qE '^[[:space:]]*//linux-cachyos-eac[[:space:]]*$' "$eac_loader/limine.conf" 2>/dev/null || exit 0
+
+limine-entry-tool --remove-kernel linux-cachyos-eac --keep-files --no-mutex --no-hooks --quiet || exit 1

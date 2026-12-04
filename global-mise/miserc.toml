@@ -1,6 +1,6 @@
 env_conf_d = true
 
 [env_sets]
-desktop = ["desktop"]
+desktop = ["desktop", "limine", "litra-autotoggle"]
 deck = ["deck"]
 server = []

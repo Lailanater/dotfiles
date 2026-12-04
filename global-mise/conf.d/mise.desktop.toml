@@ -1,6 +1,3 @@
-[dotfiles]
-"~/.config/systemd/user" = { source = "~/dotfiles/systemd", mode = "symlink-each" }
-
 [bootstrap.files."/etc/udev/rules.d/70-razer-webhid.rules"]
 source = "~/dotfiles/razer/70-razer-webhid.rules"
 owner = "root"

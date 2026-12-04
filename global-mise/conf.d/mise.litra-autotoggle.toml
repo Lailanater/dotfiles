@@ -1,0 +1,14 @@
+[tools]
+"github:timrogers/litra-autotoggle" = "latest"
+
+# Only runs inside a graphical session (KDE etc.), not on a tty: started by
+# graphical-session.target and stopped with it (part_of). Not binds_to: that would
+# make a bootstrap run from a tty pull graphical-session.target up.
+[bootstrap.linux.systemd.units.litra-autotoggle]
+description = "Turn Logitech Litra on/off with the webcam (https://github.com/timrogers/litra-autotoggle)"
+exec_start = "~/.local/share/mise/shims/litra-autotoggle"
+restart = "on-failure"
+restart_sec = "5s"
+after = ["graphical-session.target"]
+part_of = ["graphical-session.target"]
+wanted_by = ["graphical-session.target"]
