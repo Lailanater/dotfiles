@@ -45,7 +45,6 @@ opencode = { version = "latest", lazy = true }
 "~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
 "~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
 "~/.config/solaar" = { source = "~/dotfiles/solaar" }
-"~/.config/systemd/user" = { source = "~/dotfiles/systemd", mode = "symlink-each", env = "desktop" }
 
 [tasks.proton-latest]
 skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
