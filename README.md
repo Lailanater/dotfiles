@@ -6,30 +6,51 @@ Each top-level folder is one application (`nvim/`, `zsh/`, `gaming/`, ...). Wher
 
 - **Home files** are `[dotfiles]` entries, symlinked into `~`.
 - **System files** (`gaming/`, `ananicy/`, `razer/`, `scx/`) are `[bootstrap.files]` entries, installed as root-owned copies. They need sudo.
+ 
+## Quickstart
+
+1. Install mise
+
+```shell
+curl -fsSL https://mise.run | sh
+```
+
+2. Run mise bootstrap from GitHub repo
+
+#### Desktop
+
+```shell
+~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
+  --from-dir ~/dotfiles \
+  --config-dir global-mise \
+  -E desktop \
+  --save-env
+```
+
+#### Steam Deck
+
+```shell
+~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
+  --from-dir ~/dotfiles \
+  --config-dir global-mise \
+  -E deck \
+  --save-env
+```
+
+#### Server
+
+```shell
+~/.local/bin/mise bootstrap --from https://github.com/Lailanater/dotfiles.git \
+  --from-dir ~/dotfiles \
+  --config-dir global-mise \
+  -E server \
+  --save-env
+```
+
 
 ## Layout
 
-```
-global-mise/
-├── config.toml                      # settings and tools for every machine
-├── miserc.toml                      # env sets: which envs each machine loads
-├── miserc.local.toml                # this machine's set (git-ignored, written by --save-env)
-└── conf.d/
-    ├── dotfiles.toml                # home files for every machine
-    ├── mise.agents.toml             # env agents
-    ├── mise.desktop-gaming.toml     # env desktop-gaming
-    ├── mise.flatpak-gaming.toml     # env flatpak-gaming
-    └── mise.linux-desktop.toml      # env linux-desktop
-```
-
 A file in `conf.d/` named `<name>.<env>.toml` loads only on machines whose set includes `<env>`. Files without an env in the name (`dotfiles.toml`) and `config.toml` load everywhere.
-
-| Env | What it adds |
-| --- | --- |
-| `agents` | opencode config; claude-code and opencode tools |
-| `desktop-gaming` | MangoHud and Vencord/Vesktop themes; system files for Razer, `lail-gaming`, `record-game`, ananicy and scx (needs sudo) |
-| `flatpak-gaming` | Vesktop (Flatpak) theme; `proton-latest` task |
-| `linux-desktop` | autostart, easyeffects, solaar and systemd user units |
 
 ## Machines
 
@@ -45,34 +66,6 @@ server = ["agents"]
 To change what a machine gets, edit its set here. Machines pick it up on their next run, with no change on the machine itself.
 
 A set name is not an env itself: `dotfiles.desktop.toml` would never load. To have a file for one machine only, add the machine's name to its own set (e.g. `desktop = ["desktop", ...]`).
-
-## Bootstrapping a machine
-
-The first run clones the repo to `~/dotfiles`, links `~/.config/mise` to `~/dotfiles/global-mise`, then applies everything for the chosen set. `--save-env` records the set in `global-mise/miserc.local.toml`, so later commands don't need `-E`.
-
-#### Desktop
-
-```shell
-mise bootstrap --from https://github.com/Lailanater/dotfiles.git --from-dir ~/dotfiles --config-dir global-mise -E desktop --save-env
-```
-
-The `desktop-gaming` system files need sudo, so mise asks for it when it gets to them.
-
-#### Steam Deck
-
-```shell
-mise bootstrap --from https://github.com/Lailanater/dotfiles.git --from-dir ~/dotfiles --config-dir global-mise -E deck --save-env
-```
-
-No sudo needed: the `deck` set has no system files.
-
-#### Server
-
-```shell
-mise bootstrap --from https://github.com/Lailanater/dotfiles.git --from-dir ~/dotfiles --config-dir global-mise -E server --save-env
-```
-
-No sudo needed: the `server` set has no system files.
 
 ### Updating
 
