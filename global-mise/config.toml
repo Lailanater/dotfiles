@@ -37,32 +37,15 @@ usage = "latest"
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
 
 [bootstrap.packages]
-"pacman:btop" = "latest"
-"brew:btop" = { os = "macos" }
-
-"pacman:fastfetch" = "latest"
-"brew:fastfetch" = { os = "macos" }
-
-"pacman:neovim" = "latest"
-"brew:neovim" = { os = "macos" }
-
-"pacman:starship" = "latest"
-"brew:starship" = { os = "macos" }
-
-"pacman:zsh" = "latest"
-"brew:zsh" = { os = "macos" }
-
-"pacman:zsh-autosuggestions" = "latest"
-"brew:zsh-autosuggestions" = { os = "macos" }
-
-"pacman:zsh-completions" = "latest"
-"brew:zsh-completions" = { os = "macos" }
-
-"pacman:zsh-syntax-highlighting" = "latest"
-"brew:zsh-syntax-highlighting" = { os = "macos" }
-
-"pacman:eza" = "latest"
-"brew:eza" = { os = "macos" }
+btop = "latest"
+fastfetch = "latest"
+neovim = "latest"
+starship = "latest"
+zsh = "latest"
+zsh-autosuggestions = "latest"
+zsh-completions = "latest"
+zsh-syntax-highlighting = "latest"
+eza = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
