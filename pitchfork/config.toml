@@ -1,0 +1,8 @@
+[daemons]
+
+[settings.proxy]
+enable = true
+idle_timeout = "1m"
+
+[settings.web]
+auto_start = true

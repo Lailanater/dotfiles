@@ -1,6 +1,6 @@
 [settings]
 minimum_release_age = "0s"
-write_targets = { dotfiles = "~/.config/mise/conf.d/dotfiles.toml" }
+write_targets = { dotfiles = "~/.config/mise/config.toml" }
 
 [settings.dotfiles]
 root = "~/dotfiles"
@@ -20,6 +20,7 @@ rust = "latest"
 usage = "latest"
 claude-code = { version = "latest", lazy = true }
 opencode = { version = "latest", lazy = true }
+pitchfork = { version = "latest", lazy = true }
 
 [dotfiles]
 "~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
@@ -45,6 +46,7 @@ opencode = { version = "latest", lazy = true }
 "~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
 "~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
 "~/.config/solaar" = { source = "~/dotfiles/solaar" }
+"~/.config/pitchfork" = { source = "~/dotfiles/pitchfork" }
 
 [tasks.proton-latest]
 skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
