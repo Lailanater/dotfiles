@@ -18,9 +18,15 @@ pnpm = "latest"
 python = "latest"
 rust = "latest"
 usage = "latest"
+neovim = "latest"
+starship = "latest"
 claude-code = { version = "latest", lazy = true }
 opencode = { version = "latest", lazy = true }
 pitchfork = { version = "latest", lazy = true }
+lazygit = { version = "latest", lazy = true }
+fastfetch = { version = "latest", lazy = true }
+btop = { version = "latest", lazy = true }
+tmux = { version = "latest", lazy = true }
 
 [dotfiles]
 "~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
@@ -54,15 +60,19 @@ description = "Install all proton latest versions"
 run = "flatpak run com.vysp3r.ProtonPlus update all"
 
 [bootstrap.packages]
-btop = "latest"
-fastfetch = "latest"
-neovim = "latest"
-starship = "latest"
 zsh = "latest"
 zsh-autosuggestions = "latest"
 zsh-completions = "latest"
 zsh-syntax-highlighting = "latest"
-eza = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
+
+[shell_alias]
+ls = "eza --long"
+ff = "fastfetch"
+vim = "neovim"
+lg = "lazygit"
+pn = "pnpm"
+compose = "docker compose"
+pf = "pitchfork"
