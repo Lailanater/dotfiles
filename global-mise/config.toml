@@ -44,6 +44,7 @@ tmux = { version = "latest", lazy = true }
 "~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
 "~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
+"~/.zprofile" = { source = "~/dotfiles/zsh/zprofile" }
 "~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
 "~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
 "~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }

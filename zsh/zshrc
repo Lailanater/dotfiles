@@ -1,4 +1,5 @@
-export PATH="$HOME/.local/bin:$PATH"
+typeset -U path PATH
+path=("$HOME/.local/bin" $path)
 export PATH="$HOME/.local/share/JetBrains/Toolbox/scripts:$PATH"
 
 if [ -f /home/linuxbrew/.linuxbrew/bin/brew ]; then
@@ -13,44 +14,28 @@ fi
 source $HOME/.config/zsh/plugins.zsh
 source $HOME/.config/zsh/autocomplete.zsh
 
-if command_exists mise; then
-  if [[ -f ~/.local/bin/mise ]]; then
-    eval "$(~/.local/bin/mise activate zsh)"
-  else
-    eval "$(mise activate zsh)"
-  fi
-fi
-if command_exists fnox; then
-  FNOX_PATH=$(mise which fnox 2>/dev/null)
-  if [[ -n "$FNOX_PATH" ]]; then
-    eval "$($FNOX_PATH activate zsh)"
-  else
-    eval "$(fnox activate zsh)"
-  fi
-
-  # Create encryption key(s) if missing with ssh priority over age key
-  if [[ ! -f ~/.ssh/fnox && -f ~/.local/scripts/generate-fnox-ssh-keys ]]; then
-    ~/.local/scripts/generate-fnox-ssh-keys
-  fi
-  if [[ ! -f ~/.ssh/fnox && ! -f ~/.config/fnox/age.txt && -f ~/.local/scripts/generate-fnox-age-key ]]; then
-    ~/.local/scripts/generate-fnox-age-key
-  fi
-
-  # Use ssh preferably, otherwise fallback to age key
-  if [[ -f ~/.ssh/fnox ]]; then
-    export FNOX_AGE_KEY_FILE=~/.ssh/fnox
-  elif [[ -f ~/.config/fnox/age.txt ]]; then
-    export FNOX_AGE_KEY=$(cat ~/.config/fnox/age.txt | grep "AGE-SECRET-KEY")
-  fi
-fi
-if command_exists pitchfork; then
-  eval "$(pitchfork activate zsh)"
-fi
-
+eval "$(mise activate zsh)"
+eval "$(pitchfork activate zsh)"
 eval "$(starship init zsh)"
 
-if command_exists tmux && \
-  [[ -f $HOME/.local/bin/tmux-sessionizer ]] && \
+eval "$(fnox activate zsh)"
+# Create encryption key(s) if missing with ssh priority over age key
+if [[ ! -f ~/.ssh/fnox && -f ~/.local/scripts/generate-fnox-ssh-keys ]]; then
+  ~/.local/scripts/generate-fnox-ssh-keys
+fi
+if [[ ! -f ~/.ssh/fnox && ! -f ~/.config/fnox/age.txt && -f ~/.local/scripts/generate-fnox-age-key ]]; then
+  ~/.local/scripts/generate-fnox-age-key
+fi
+
+# Use ssh preferably, otherwise fallback to age key
+if [[ -f ~/.ssh/fnox ]]; then
+  export FNOX_AGE_KEY_FILE=~/.ssh/fnox
+elif [[ -f ~/.config/fnox/age.txt ]]; then
+  export FNOX_AGE_KEY=$(cat ~/.config/fnox/age.txt | grep "AGE-SECRET-KEY")
+fi
+
+
+if [[ -f $HOME/.local/bin/tmux-sessionizer ]] && \
   ! is_steam_deck && \
   ! (echo "$TERMINAL_EMULATOR" | grep -q "JetBrains"); then
 
