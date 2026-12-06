@@ -29,13 +29,21 @@ btop = { version = "latest", lazy = true }
 tmux = { version = "latest", lazy = true }
 
 [dotfiles]
+"~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
+"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.config/alacritty" = { source = "~/dotfiles/alacritty" }
+"~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
 "~/.config/btop" = { source = "~/dotfiles/btop" }
+"~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
 "~/.config/fastfetch" = { source = "~/dotfiles/fastfetch" }
 "~/.config/ghostty" = { source = "~/dotfiles/ghostty", mode = "symlink-each" }
 "~/.config/nvim" = { source = "~/dotfiles/nvim" }
+"~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
+"~/.config/pitchfork" = { source = "~/dotfiles/pitchfork" }
 "~/.config/sh" = { source = "~/dotfiles/sh" }
+"~/.config/solaar" = { source = "~/dotfiles/solaar" }
 "~/.config/starship.toml" = { source = "~/dotfiles/starship/starship.toml" }
+"~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.config/wezterm" = { source = "~/dotfiles/wezterm" }
 "~/.config/zsh" = { source = "~/dotfiles/zsh/config" }
 "~/.ideavimrc" = { source = "~/dotfiles/ideavim/ideavimrc" }
@@ -43,17 +51,10 @@ tmux = { version = "latest", lazy = true }
 "~/.local/scripts" = { source = "~/dotfiles/scripts" }
 "~/.local/share/fonts" = { source = "~/dotfiles/fonts", mode = "symlink-each" }
 "~/.tmux.conf" = { source = "~/dotfiles/tmux/tmux.conf" }
-"~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
-"~/.zprofile" = { source = "~/dotfiles/zsh/zprofile" }
-"~/.config/opencode" = { source = "~/dotfiles/opencode", mode = "symlink-each" }
-"~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
-"~/.config/Vencord/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
-"~/.config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
 "~/.var/app/dev.vencord.Vesktop/config/vesktop/themes/catppuccin-mocha.theme.css" = { source = "~/dotfiles/vencord/catppuccin-mocha.theme.css" }
-"~/.config/autostart" = { source = "~/dotfiles/autostart", mode = "symlink-each" }
-"~/.config/easyeffects" = { source = "~/dotfiles/easyeffects" }
-"~/.config/solaar" = { source = "~/dotfiles/solaar" }
-"~/.config/pitchfork" = { source = "~/dotfiles/pitchfork" }
+"~/.zprofile" = { source = "~/dotfiles/zsh/zprofile" }
+"~/.zshenv" = { source = "~/dotfiles/zsh/zshenv" }
+"~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
 
 [tasks.proton-latest]
 skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
@@ -68,12 +69,3 @@ zsh-syntax-highlighting = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
-
-[shell_alias]
-ls = "eza --long"
-ff = "fastfetch"
-vim = "neovim"
-lg = "lazygit"
-pn = "pnpm"
-compose = "docker compose"
-pf = "pitchfork"
