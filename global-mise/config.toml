@@ -19,14 +19,9 @@ python = "latest"
 rust = "latest"
 usage = "latest"
 neovim = "latest"
-starship = "latest"
 claude-code = { version = "latest", lazy = true }
 opencode = { version = "latest", lazy = true }
 pitchfork = { version = "latest", lazy = true }
-lazygit = { version = "latest", lazy = true }
-fastfetch = { version = "latest", lazy = true }
-btop = { version = "latest", lazy = true }
-tmux = { version = "latest", lazy = true }
 
 [dotfiles]
 "~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
@@ -66,6 +61,12 @@ zsh = "latest"
 zsh-autosuggestions = "latest"
 zsh-completions = "latest"
 zsh-syntax-highlighting = "latest"
+starship = "latest"
+eza = "latest"
+btop = "latest"
+tmux = "latest"
+fastfetch = "latest"
+lazygit = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
