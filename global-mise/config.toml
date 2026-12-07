@@ -70,3 +70,6 @@ lazygit = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
+
+[env]
+_.source = "~/.config/mise/fnox-env.sh"

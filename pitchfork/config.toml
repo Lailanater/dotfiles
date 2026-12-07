@@ -1,6 +1,7 @@
 [daemons]
 
 [settings.proxy]
+port = 8443
 enable = true
 idle_timeout = "1m"
 
