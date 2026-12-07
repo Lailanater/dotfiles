@@ -13,8 +13,8 @@ age = "latest"
 fnox = "latest"
 go = "latest"
 node = "latest"
-pipx = "latest"
-pnpm = "latest"
+pipx = { version = "latest", lazy = true }
+pnpm = { version = "latest", lazy = true }
 python = "latest"
 rust = "latest"
 usage = "latest"
@@ -22,6 +22,7 @@ neovim = "latest"
 claude-code = { version = "latest", lazy = true }
 opencode = { version = "latest", lazy = true }
 pitchfork = { version = "latest", lazy = true }
+aube = { version = "latest", lazy = true }
 
 [dotfiles]
 "~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
