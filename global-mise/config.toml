@@ -71,6 +71,7 @@ btop = "latest"
 tmux = "latest"
 fastfetch = "latest"
 lazygit = "latest"
+meld = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
