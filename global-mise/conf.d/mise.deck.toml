@@ -11,6 +11,12 @@ system_packages.managers = ["brew", "brew-cask", "flatpak-user"]
 "flatpak-user:org.mozilla.firefox" = "latest"
 "flatpak-user:org.prismlauncher.PrismLauncher" = "latest"
 "flatpak-user:org.wezfurlong.wezterm" = "latest"
+"meld" = { state = "absent" }                              # use flatpak instead
+"flatpak-user:org.gnome.meld" = "latest"
 
 [bootstrap.user]
 login_shell = "/usr/bin/zsh"
+
+[wrappers.meld]
+command = "flatpak"
+args = ["run", "org.gnome.meld"]
