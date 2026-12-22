@@ -1,14 +1,6 @@
 #!/usr/bin/env bash
 
-## Optiscaler ##
-# Changes the Optiscaler menu button to "Home" instead of the default "Insert"
-# export PROTON_OPTISCALER_CONFIG="Menu.ShortcutKey=0x24"
-
-## FSR ##
-# export PROTON_FSR4_UPGRADE=${PROTON_FSR4_UPGRADE:-1}
-
-## Low Latency ##
-# export LOW_LATENCY_LAYER=${LOW_LATENCY_LAYER:-1}
+# Only edit this file in ~/dotfiles/gaming/lail-gaming - then do `mise bootstrap`
 
 ## Mangohud ##
 if [[ -n "$FPS_LIMIT" ]]; then
@@ -16,4 +8,4 @@ if [[ -n "$FPS_LIMIT" ]]; then
   export MANGOHUD_CONFIG=read_cfg,fps_limit=${FPS_LIMIT}
 fi
 
-exec mangohud game-performance "$@"
+exec game-performance mangohud "$@"
