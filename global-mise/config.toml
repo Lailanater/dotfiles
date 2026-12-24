@@ -2,9 +2,6 @@
 minimum_release_age = "0s"
 write_targets = { dotfiles = "~/.config/mise/config.toml" }
 
-[settings.dotfiles]
-root = "~/dotfiles"
-
 [settings.self_update]
 auto = true
 
@@ -26,6 +23,9 @@ claude-code = { version = "latest", lazy = true }
 opencode = { version = "latest", lazy = true }
 pitchfork = { version = "latest", lazy = true }
 aube = { version = "latest", lazy = true }
+
+[settings.dotfiles]
+root = "~/dotfiles"
 
 [dotfiles]
 "~/.config/MangoHud" = { source = "~/dotfiles/mangohud" }
@@ -54,6 +54,8 @@ aube = { version = "latest", lazy = true }
 "~/.zprofile" = { source = "~/dotfiles/zsh/zprofile" }
 "~/.zshenv" = { source = "~/dotfiles/zsh/zshenv" }
 "~/.zshrc" = { source = "~/dotfiles/zsh/zshrc" }
+"~/.config/arch-update" = { source = "~/dotfiles/arch-update/config" }
+"~/.config/autostart/arch-update-tray.desktop" = { source = "~/dotfiles/arch-update/autostart/arch-update-tray.desktop" }
 
 [tasks.proton-latest]
 skip_if = "! command -v flatpak || (flatpak list --app | ! grep 'com.vysp3r.ProtonPlus')"
