@@ -27,13 +27,13 @@ function update_package_manager() {
       fi
     fi
   elif command_exists pacman && ! is_steam_deck; then
-    if command_exists paru; then
+    if command_exists cachy-update; then
+      cachy-update
+    elif command_exists paru; then
       paru
     else
       sudo pacman -Syu
     fi
-    echo "Removing unused packages (orphans)..."
-    pacman -Qdtq | sudo pacman -Rns --noconfirm - 2>/dev/null
   fi
 
   # Homebrew update (might have both package manager and homebrew installed)
@@ -63,7 +63,9 @@ function update_mise() {
 }
 
 update_package_manager
-update_flatpak
+if ! command_exists cachy-update; then
+  update_flatpak
+fi
 update_mise
 
 if $reboot_after_update; then
