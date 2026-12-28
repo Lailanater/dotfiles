@@ -73,7 +73,7 @@ btop = "latest"
 tmux = "latest"
 fastfetch = "latest"
 lazygit = "latest"
-meld = { os = "linux", names = { flatpak-user = "org.gnome.meld" } }
+meld = { env = "desktop" }
 "brew-cask:meld" = { os = "macos" }
 
 [bootstrap.user]

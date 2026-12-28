@@ -11,6 +11,7 @@ system_packages.managers = ["brew", "brew-cask", "flatpak-user"]
 "flatpak-user:org.mozilla.firefox" = "latest"
 "flatpak-user:org.prismlauncher.PrismLauncher" = "latest"
 "flatpak-user:org.wezfurlong.wezterm" = "latest"
+"flatpak-user:org.gnome.meld" = "latest"
 
 [bootstrap.user]
 login_shell = "/usr/bin/zsh"
