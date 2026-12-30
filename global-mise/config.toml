@@ -75,6 +75,8 @@ fastfetch = "latest"
 lazygit = "latest"
 meld = { env = "desktop" }
 "brew-cask:meld" = { os = "macos" }
+"brew-cask:docker/tap/sbx" = { os = "macos" }
+"aur:docker-sbx" = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"

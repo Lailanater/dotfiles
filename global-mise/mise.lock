@@ -138,49 +138,49 @@ url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/clau
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931991558"
 
 [[tools.fnox]]
-version = "1.55.0"
+version = "1.58.0"
 backend = "packslip:github.com/jdx/fnox"
 specifiers = ["latest"]
 
 [tools.fnox."platforms.linux-arm64"]
-checksum = "sha256:8ce78051ad9db431afaa07b941005872dab084a0c82b3a1f4e52aad87f7dc020"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:85242931788373dbeda43bb4f4a318fd8ac74a7a9e6b0c938bdc07189d73819c"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-arm64-musl"]
-checksum = "sha256:77b304408dc09a08abcefb775bf445c5a3bb74b1b252a81e448cc7c0b3612150"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:fd6988f8677f8edda919e7f85bf0c9126811e3677bca82ad6f33b8127399d52d"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-x64"]
-checksum = "sha256:f5509433c00514fc4e44f31b186acc0814d11eb2147067f4977cf890a5950f44"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:83951ff1a7fa56ca659c9af547a21de329f5d3c2ad414d94ca199a438f554db2"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-x64-musl"]
-checksum = "sha256:a02d247e72e6108b6b840cf23287cebde522650ef4b52ef8f284d22f13f9a128"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:ede558e5c8058c49b4175bd99384d200543ee22374ba0c8aa376c1ea7fc92faf"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.macos-arm64"]
-checksum = "sha256:4e2f81e4db5cafb2d1eaca95fea891e94e90bc0991a5383230f3e698a2b6a6b4"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:4e9c1293d6c5901072839a1475932551d77c9c684602a5c963d3f781a513dfbd"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.macos-x64"]
-checksum = "sha256:472413f32c795aab205216ba325e17ac6f35346d0edf88d9afc8033b5fc0e4b2"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-apple-darwin.tar.gz"
+checksum = "sha256:8d9eafb86d80ca7e4667049fdccc19f965bba13b1894707e2e09a235ca31962f"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-x86_64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.windows-x64"]
-checksum = "sha256:722d54b039458be3a6f1c99310043a6ed4b729e6b081db39c5aac658ddb51892"
-url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:7192f6f3e1858d8c6148552a51a7c13f338c7e8cb1963f981bc87fed6f4c535b"
+url = "https://github.com/jdx/fnox/releases/download/v1.58.0/fnox-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
@@ -285,7 +285,7 @@ checksum = "sha256:d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37d
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip"
 
 [[tools.opencode]]
-version = "2.6.7"
+version = "2.7.0"
 backend = "github:anomalyco/opencode"
 specifiers = ["latest"]
 
@@ -296,45 +296,45 @@ version_prefix = "v"
 repository = "github.com/anomalyco/opencode"
 
 [tools.opencode."platforms.linux-arm64"]
-checksum = "sha256:0dfa90d9c80b232d017b6d14432306e47ed491eb9e99efdf2a8c2b4e261ee184"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920878067"
+checksum = "sha256:15ed34ebf68256a86b808ccbd99d32e9ab654186487c06d8199acb662edb498a"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963936441"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.linux-arm64-musl"]
-checksum = "sha256:5395ecbc685f6ead39d783c8fbb9cbdd0fbbd09b6435283e1ca7cb15f96074cc"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920877487"
+checksum = "sha256:f20b75477ccf5240b260adece64540e8b597f7999ee1ff7c0eee8fa029814202"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963936432"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.linux-x64"]
-checksum = "sha256:528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920878750"
+checksum = "sha256:da3079ad0a80fa2c4c751ac5a14e1d6f7877f2529cbc417a039fe563e7171c60"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963937180"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.linux-x64-musl"]
-checksum = "sha256:18c3cc58bf2b81da9722d435e7af45609d194b3a504dc2cbf5806785176451a6"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920878714"
+checksum = "sha256:36e0e3b5ab6675c37cbbb5311b46c295526e64d3bff998725e2dffe44f352383"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963937045"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.macos-arm64"]
-checksum = "sha256:d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920875256"
+checksum = "sha256:241b846a3008c6b5ca091f50d9cedcfcebd21b298d51e9b83c451bb2821a055c"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-arm64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963934176"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.macos-x64"]
-checksum = "sha256:b13e35a091aa5660a878ec47f572665c954259de610bdcbbe8377f2a6ee9350c"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-x64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920875284"
+checksum = "sha256:d6de7ff9c2d230d1db7b0ef7be6b94c586c6bf88c719b9b2c35be849b8781061"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-x64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963934189"
 provenance = "github-attestations"
 
 [tools.opencode."platforms.windows-x64"]
-checksum = "sha256:f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2"
-url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip"
-url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920879280"
+checksum = "sha256:f4c6984bf4c2a1992ddaba521ffb6d2010928257b625a73c503f7f793c0dd7fa"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-x64.zip"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/963937868"
 provenance = "github-attestations"
 
 [[tools.pipx]]
@@ -378,7 +378,7 @@ url = "https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz"
 url_api = "https://api.github.com/repos/pypa/pipx/releases/assets/906592225"
 
 [[tools.pitchfork]]
-version = "2.41.0"
+version = "2.42.0"
 backend = "packslip:github.com/jdx/pitchfork"
 specifiers = ["latest"]
 unsupported_platforms = [
@@ -388,26 +388,26 @@ unsupported_platforms = [
 ]
 
 [tools.pitchfork."platforms.linux-arm64"]
-checksum = "sha256:b6e96d206b129fa76611e5259b2c078020025b29e3fcdcf79ca54adb7c4d023f"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.41.0/pitchfork-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:9b99d76bf1a6fc79751602cd8aef139ee2047f2bbb4e56f03879cb166321a590"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.42.0/pitchfork-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
 repository_ids = { repository = "899500793" }
 
 [tools.pitchfork."platforms.linux-x64"]
-checksum = "sha256:f4a2d853c14407989d30c63d53a3118562e08df8bf513cc7bc2185a1117b8573"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.41.0/pitchfork-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:f635de82d4f6a411b563a048511b0a8c2c654407d465761f6654b58d36acf373"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.42.0/pitchfork-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
 repository_ids = { repository = "899500793" }
 
 [tools.pitchfork."platforms.macos-arm64"]
-checksum = "sha256:55be7fa6a110a4e5f51a28e2f02f3870bad7ea34cd59c23a37ede4244b6f8674"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.41.0/pitchfork-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:de9de3cfe190a94c2ee7e3c3cf6acede2cf61cfaff0ebe2b509be4e646ff318a"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.42.0/pitchfork-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
 repository_ids = { repository = "899500793" }
 
 [tools.pitchfork."platforms.windows-x64"]
-checksum = "sha256:dbf9dceec61eef4ff71ed8d307bfabc632640ef70650c09fd1380cce52abd3a1"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.41.0/pitchfork-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:44ac038832aecdb5290751f9e898f29e9bbb9de5bfed8ff7465b5a0e8a13e33c"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.42.0/pitchfork-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
 repository_ids = { repository = "899500793" }
 
@@ -504,48 +504,48 @@ backend = "core:rust"
 specifiers = ["latest"]
 
 [[tools.usage]]
-version = "7.8.0"
+version = "8.0.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.linux-arm64"]
-checksum = "sha256:859abde809565d648568b1f5157886e7c79e41e547fb428771bfdb0548ef1d72"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:5ff64c58b8bc896dfb4248ebb57449097f6941298aa5b0186f0692d3d31bcb82"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-arm64-musl"]
-checksum = "sha256:db9e9c643ad735741fa4256b57a99e332f68f9e9f4fc6ef66c4f8e097e56ba04"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:a1dd38f4478a46982435f138b06cd9f1bc991db9de1930d057a3f3c364858f12"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:97b075ec81689095b98e5235d4514bba7537df8bcb0977fbe1a9c3aa42877b51"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:00c39b500b231f646ffd02948bed01c1e30f920127c57af08690c3fa92bc034c"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64-musl"]
-checksum = "sha256:8ffecc05a3d57eca09b4de089b57a2d505594d3ca728feb4635c55d5b796a563"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:d65e579db362cb4cc4836fc4b17bdfb2e9dd3c4b75c71e255b7ac6b9eff33bc0"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:a466b6ee8c69b23f15b1dfba0dbe83259cd47ef1d99671d2fcf45036a6d895f6"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:a6161974b3ce4a0d105434237b2ccb1c814fda12ed05df0b31dca43ef7452ae1"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-x64"]
-checksum = "sha256:a466b6ee8c69b23f15b1dfba0dbe83259cd47ef1d99671d2fcf45036a6d895f6"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:a6161974b3ce4a0d105434237b2ccb1c814fda12ed05df0b31dca43ef7452ae1"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.windows-x64"]
-checksum = "sha256:b3b9eeae4f081f4ea3e64d1caecdaabf232db78f7eda259561088615e5255818"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:1df2dd0155d21c4e60a6dc2f7bc2ea7148961667519d8a567cbfe49cd645f8c5"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
