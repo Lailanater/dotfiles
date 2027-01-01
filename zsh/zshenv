@@ -4,4 +4,6 @@ path=("$HOME/.local/share/JetBrains/Toolbox/scripts" $path)
 
 export SUDO_EDITOR="$(which nvim)"
 export EDITOR="$(which nvim)"
-export DIFFPROG="$(which meld)"
+if command -v meld >/dev/null 2>&1; then
+  export DIFFPROG="$(which meld)"
+fi
