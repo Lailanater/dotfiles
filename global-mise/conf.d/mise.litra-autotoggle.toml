@@ -12,3 +12,10 @@ restart_sec = "5s"
 after = ["graphical-session.target"]
 part_of = ["graphical-session.target"]
 wanted_by = ["graphical-session.target"]
+
+[bootstrap.files."/etc/udev/rules.d/99-litra.rules"]
+source = "~/dotfiles/litra-autotoggle/99-litra.rules"
+owner = "root"
+group = "root"
+os = "linux"
+on_change = ["sudo udevadm control --reload-rules", "sudo udevadm trigger"]

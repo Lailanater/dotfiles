@@ -3,48 +3,47 @@
 lockfile_version = 5
 
 [[tools."github:timrogers/litra-autotoggle"]]
-version = "1.4.1"
+version = "1.5.0"
 backend = "github:timrogers/litra-autotoggle"
 specifiers = ["latest"]
 
 [tools."github:timrogers/litra-autotoggle"."platforms.linux-arm64"]
-checksum = "sha256:0f9e2df1e3e8bb8dab2eb2044a357829984a8143781d76d1b683b5ea1d0424cf"
+checksum = "sha256:42874a8813b7d33bb1533a77eb8e21018d8e938ac865b3efb114c8658d5d3768"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_linux-aarch64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008928"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_linux-aarch64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414012"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.linux-arm64-musl"]
-checksum = "sha256:0f9e2df1e3e8bb8dab2eb2044a357829984a8143781d76d1b683b5ea1d0424cf"
+checksum = "sha256:42874a8813b7d33bb1533a77eb8e21018d8e938ac865b3efb114c8658d5d3768"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_linux-aarch64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008928"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_linux-aarch64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414012"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.linux-x64"]
-checksum = "sha256:6f4152fdc3b07c33aa15339eee7829abf59980125570523d958d16b3d20ce886"
-checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_linux-amd64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008929"
+checksum = "sha256:51ca105591b472d6ecd953a0c5219f5feee61fa1c6236d9c73b42d8eb56819c3"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_linux-amd64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414011"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.linux-x64-musl"]
-checksum = "sha256:6f4152fdc3b07c33aa15339eee7829abf59980125570523d958d16b3d20ce886"
+checksum = "sha256:51ca105591b472d6ecd953a0c5219f5feee61fa1c6236d9c73b42d8eb56819c3"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_linux-amd64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008929"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_linux-amd64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414011"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.macos-arm64"]
-checksum = "sha256:d1facf188033c1d54289752e9a063cf73975456c61b5e282516d12bfd39d93a2"
+checksum = "sha256:0baf130d5396e9f4f91330651e7354933bada510bdb21cf51b296f7032182b4c"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_darwin-aarch64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008932"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_darwin-aarch64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414013"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.macos-x64"]
-checksum = "sha256:22fcb7d14fc25f00a0b33f8f87a7b1c482c502f15e13125e3636c869a7ba7c11"
+checksum = "sha256:bc6e17d6dc7ab4d0e8e6e193c486376e74345bc143f714117f09b2e7a9788c14"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_darwin-amd64"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008927"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_darwin-amd64"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414014"
 
 [tools."github:timrogers/litra-autotoggle"."platforms.windows-x64"]
-checksum = "sha256:59ed282d61cd6be4216050974ab66b93d497bf54e36b702f8429f289ab359e72"
+checksum = "sha256:55b5562b42441cdd3bc057b5f345d2578be1c28611a976e5d8d0876850db0944"
 checksum_source = "mise-versions"
-url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.4.1/litra-autotoggle_v1.4.1_windows-amd64.exe"
-url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/583008931"
+url = "https://github.com/timrogers/litra-autotoggle/releases/download/v1.5.0/litra-autotoggle_v1.5.0_windows-amd64.exe"
+url_api = "https://api.github.com/repos/timrogers/litra-autotoggle/releases/assets/985414009"
