@@ -3,6 +3,7 @@
 # Only edit this file in ~/dotfiles/gaming/lail-gaming - then do `mise bootstrap`
 
 ## Mangohud ##
+MANGOHUD_CONFIGFILE=${MANGOHUD_CONFIGFILE:-$HOME/.config/MangoHud/MangoHud.conf}
 if [[ -n "$FPS_LIMIT" ]]; then
   # FPS_LIMIT=0 is uncapped
   export MANGOHUD_CONFIG=read_cfg,fps_limit=${FPS_LIMIT}
